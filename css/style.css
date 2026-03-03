@@ -1,0 +1,79 @@
+/* START GENERAL STYLE */
+
+img {
+  width: 100%;
+  display: block;
+}
+
+.container {
+  width: 80%;
+  margin-inline: auto;
+}
+
+body {
+  font-family: sans-serif;
+}
+
+.d-inline-block {
+  display: inline-block;
+}
+
+/* END GENERAL STYLE */
+
+/* START HERO STYLE */
+
+#hero {
+  margin-top: 100px;
+}
+
+#hero .container {
+  /* background-color: tomato; */
+}
+
+#hero .container .hero-text {
+  width: 45%;
+}
+
+#hero .container .hero-text h1 {
+  font-size: 60px;
+  font-weight: 700;
+  color: #101929;
+  margin-top: 0px;
+}
+
+#hero .container .hero-text p {
+  font-size: 20px;
+  font-weight: 400;
+  color: #4b5465;
+  line-height: 32.5px;
+}
+
+#hero .container .hero-text button {
+  padding-inline: 32px;
+  padding-block: 16px;
+  font-size: 18px;
+  font-weight: 500;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#hero .container .hero-text button.btn-start {
+  background-color: #000;
+  color: #fefeff;
+  border: none;
+}
+#hero .container .hero-text button.btn-learn {
+  background-color: transparent;
+  color: #364153;
+  border: 2px solid #d1d5dc;
+}
+
+#hero .container .hero-img {
+  width: 35%;
+  margin-inline-start: 150px;
+  border-radius: 16px;
+  overflow: hidden;
+  vertical-align: top;
+}
+
+/* END HERO STYLE */
