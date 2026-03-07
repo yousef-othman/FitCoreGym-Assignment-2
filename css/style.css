@@ -5,13 +5,16 @@ img {
   display: block;
 }
 
+body {
+  font-family: sans-serif;
+}
 .container {
   width: 80%;
   margin-inline: auto;
 }
 
-body {
-  font-family: sans-serif;
+.clear-fix {
+  clear: both;
 }
 
 .d-inline-block {
@@ -55,6 +58,7 @@ body {
   font-weight: 500;
   border-radius: 8px;
   cursor: pointer;
+  margin-right: 15px;
 }
 
 #hero .container .hero-text button.btn-start {
@@ -77,3 +81,118 @@ body {
 }
 
 /* END HERO STYLE */
+
+/* START why-choose-us STYLE */
+#why-choose-us {
+  /* text-align: center; */
+  background-color: #ffffff;
+  padding-block: 90px;
+}
+
+#why-choose-us .title {
+  text-align: center;
+}
+
+#why-choose-us .title h2 {
+  font-size: 36px;
+  font-weight: 700;
+}
+#why-choose-us .title p {
+  font-size: 20px;
+  font-weight: 400;
+  color: #4b5465;
+}
+
+#why-choose-us .card {
+  padding: 32px;
+  border: solid 1px #bedbff;
+  background-color: #dbeafe;
+  width: 25%;
+  display: inline-block;
+  text-align: center;
+  border-radius: 16px;
+  margin-inline: auto;
+}
+
+#why-choose-us .card p {
+  color: #364153;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 23px;
+}
+
+#why-choose-us .card-2 {
+  border: solid 1px #a4f4cf;
+  background-color: #d0fae5;
+
+  margin-left: 46px;
+}
+
+#why-choose-us .card-3 {
+  border: solid 1px #e9d4ff;
+  background-color: #f3e8ff;
+  margin-left: 46px;
+  height: 204px;
+  vertical-align: top;
+}
+
+#why-choose-us .card .outer {
+  margin-inline: auto;
+  width: 60px;
+  height: 60px;
+  background-color: #155dfc;
+  border-radius: 12px;
+  padding: 1px;
+}
+#why-choose-us .card .outer-2 {
+  background-color: #009966;
+}
+#why-choose-us .card .outer-3 {
+  background-color: #9810fa;
+}
+
+#why-choose-us .card .outer .inner {
+  margin-inline: auto;
+  width: 30px;
+  height: 30px;
+  background-color: #ffffff;
+  border-radius: 6px;
+  margin-top: 14px;
+}
+
+#why-choose-us .card .outer .inner-2 {
+  border-radius: 50%;
+}
+#why-choose-us .card .outer .inner-3 {
+  border-radius: 4px;
+}
+
+#why-choose-us .more-than {
+  margin-top: 50px;
+}
+
+#why-choose-us .more-than .img-wrapper {
+  width: 45%;
+  float: left;
+  border-radius: 12px;
+  overflow: hidden;
+}
+#why-choose-us .more-than .details {
+  margin-right: 20px;
+  float: right;
+  width: 45%;
+}
+#why-choose-us .more-than .details h3 {
+  font-size: 30px;
+  font-weight: 700;
+  margin-top: 0;
+}
+
+#why-choose-us .more-than .details div {
+  border-left: solid 4px black;
+  padding-left: 20px;
+}
+#why-choose-us .more-than .details div p {
+  color: #4b5465;
+}
+/* END why-choose-us STYLE */
