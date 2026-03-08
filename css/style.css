@@ -196,3 +196,98 @@ body {
   color: #4b5465;
 }
 /* END why-choose-us STYLE */
+
+/* START TESTMONIAL STYLE */
+#testimonials {
+  background-color: #f9fafb;
+  padding-block: 48px;
+}
+
+#testimonials .title {
+  text-align: center;
+}
+#testimonials .title h2 {
+  font-size: 40px;
+  font-weight: 700;
+  margin-bottom: 24px;
+}
+#testimonials .title p {
+  font-size: 20px;
+  font-weight: 400;
+  color: #4b5465;
+}
+#testimonials .card {
+  padding: 32px;
+  border-radius: 12px;
+  width: 25%;
+  margin-top: 50px;
+  float: left;
+}
+#testimonials .card.card-1 {
+  border: solid #bfdaff 1px;
+  background-color: #eef7ff;
+}
+#testimonials .card.card-2 {
+  border: solid #a4f5ce 1px;
+  background-color: #ecfcf4;
+  margin-left: 51px;
+}
+#testimonials .card.card-3 {
+  border: solid #e8d5ff 1px;
+  background-color: #fbf5fe;
+  margin-left: 51px;
+}
+
+#testimonials .card .person .img-wrapper {
+  width: 20%;
+  float: left;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+#testimonials .card .person .name {
+  width: 70%;
+  float: left;
+  margin-top: 10px;
+  margin-left: 10px;
+}
+
+#testimonials .card .person .name h3,
+#testimonials .card .person .name p {
+  margin: 0;
+}
+#testimonials .card .person .name p {
+  margin-top: 5px;
+  color: #364153;
+}
+
+#testimonials .card blockquote {
+  line-height: 26px;
+  color: #364153;
+  margin-left: 10px;
+  margin-right: 0;
+}
+
+#testimonials .services {
+  background-color: #f0f4f9;
+  border: 1px solid #e3e8f1;
+  border-radius: 16px;
+  padding: 24 48px;
+  margin-top: 50px;
+  text-align: center;
+}
+
+#testimonials .services .service {
+  float: left;
+  margin-inline: 95px;
+}
+#testimonials .services .service h3 {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+#testimonials .services .service p {
+  color: #4b5465;
+}
+/* START END STYLE */
