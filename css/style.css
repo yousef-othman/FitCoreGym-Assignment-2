@@ -302,6 +302,10 @@ body {
 
 /* START membership STYLE */
 
+#membership {
+  padding-block: 80px;
+}
+
 #membership .container {
   width: 60%;
 }
