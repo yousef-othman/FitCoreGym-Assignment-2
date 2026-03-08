@@ -13,6 +13,13 @@ body {
   margin-inline: auto;
 }
 
+.f-left {
+  float: left;
+}
+.f-right {
+  float: right;
+}
+
 .clear-fix {
   clear: both;
 }
@@ -290,4 +297,164 @@ body {
 #testimonials .services .service p {
   color: #4b5465;
 }
-/* START END STYLE */
+/* END testimonials STYLE */
+
+/* START membership STYLE */
+
+#membership .container {
+  width: 60%;
+}
+
+#membership .title {
+  text-align: center;
+}
+#membership .title h2 {
+  font-size: 36px;
+  font-weight: 700;
+}
+
+#membership .title p {
+  width: 80%;
+  margin-inline: auto;
+  font-size: 20px;
+  font-weight: 400;
+  color: #4b5465;
+}
+
+#membership form {
+  padding: 48px;
+  background-color: #f9fafb;
+  font-size: 18px;
+  border-radius: 16px;
+}
+
+#membership form .fname,
+#membership form .lname {
+  width: 49%;
+  float: left;
+}
+#membership form .lname {
+  float: right;
+}
+
+input,
+select,
+textarea,
+#membership form .btn button {
+  width: 100%;
+  padding-block: 16px;
+  padding-inline: 24px;
+  border: 1px #d1d5dc solid;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  box-sizing: border-box;
+  font-size: 18px;
+}
+
+#membership form .btn button {
+  font-size: 20px;
+  font-weight: 500;
+  background-color: #000000;
+  color: white;
+}
+
+#membership form .btn + p {
+  font-size: 14px;
+  font-weight: 400;
+  text-align: center;
+  color: #4b5465;
+}
+
+button {
+  cursor: pointer;
+}
+
+textarea {
+  resize: none;
+}
+
+/* END membership STYLE */
+
+/* START FOOTER STYLE */
+
+#footer {
+  padding-block: 50px;
+  background-color: #101828;
+  color: #99a1af;
+}
+
+#footer .container {
+  border-bottom: 1px #232c3d solid;
+}
+a {
+  text-decoration: none;
+  color: #99a1af;
+  margin-right: 20px;
+}
+
+#footer .fitCore {
+  width: 45%;
+  float: left;
+}
+
+#footer .fitCore h2 {
+  color: white;
+}
+
+#footer .fitCore p {
+  line-height: 30px;
+}
+
+#footer .links {
+  width: 25%;
+  float: left;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+ul li {
+  margin-block: 20px;
+}
+
+#footer .links h3 {
+  color: white;
+}
+
+#footer .contact {
+  width: 25%;
+  float: left;
+}
+
+#footer .contact h3 {
+  color: white;
+}
+
+#footer dt {
+  color: white;
+}
+
+#footer .contact dd {
+  margin-inline: 0;
+  font-weight: 400;
+  margin-block: 15px;
+}
+
+#footer .container-2 {
+  width: 80%;
+  margin: auto;
+}
+#footer .container-2 div p {
+  margin: 0;
+}
+
+#footer .container-2 div {
+  margin-top: 20px;
+}
+
+#footer .container-2 div.f-right a:last-child {
+  margin-right: 0;
+}
+
+/* END FOOTER STYLE */
